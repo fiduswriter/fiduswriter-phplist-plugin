@@ -1,5 +1,5 @@
 {
     dependencies: {
-        "fwtoolkit": "^1.0.11"
+        "fwtoolkit": "^1.0.12"
     }
 }
