@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-05-14 09:50+0000\n"
+"POT-Creation-Date: 2026-12-19 06:52+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -18,19 +18,19 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=4; plural=(n == 1 && n % 1 == 0) ? 0 : (n >= 2 && n <= 4 && n % 1 == 0) ? 1: (n % 1 != 0 ) ? 2 : 3;\n"
 
-#: phplist/static/js/modules/phplist/index.js:31
+#: assets/js/modules/phplist/index.ts:31
 msgid "Subscribed to email list"
 msgstr "Přihlášen k odběru e-mailového seznamu"
 
-#: phplist/static/js/modules/phplist/templates.js:3
+#: assets/js/modules/phplist/templates.ts:3
 msgid "Yes"
 msgstr "Ano"
 
-#: phplist/static/js/modules/phplist/templates.js:4
+#: assets/js/modules/phplist/templates.ts:4
 msgid "No"
 msgstr "Žádný"
 
-#: phplist/static/js/modules/phplist/templates.js:6
+#: assets/js/modules/phplist/templates.ts:6
 msgid ""
 "I would like to receive information about news and updates to the service by"
 " email."
